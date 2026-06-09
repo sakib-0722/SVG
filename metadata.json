@@ -1,0 +1,6 @@
+{
+  "name": "SVG Studio",
+  "description": "Interactive SVG vector designer, viewer and editor. Create, customize, and edit SVG shapes, paths and colors visually or via code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
